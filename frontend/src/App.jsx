@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Activity, CalendarDays, Clock3, HeartPulse, Stethoscope } from "lucide-react";
 
-const API = "http://localhost:5000/api";
+const API = `${import.meta.env.VITE_API_URL || ""}/api`;
 const today = new Date();
 const localDate = new Date(today.getTime() - today.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
 
